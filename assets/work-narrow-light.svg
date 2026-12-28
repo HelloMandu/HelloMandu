@@ -1,67 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="909" viewBox="0 0 400 909" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="373" viewBox="0 0 360 373" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Helvetica, Arial, sans-serif">
 <title id="t">맡은 일</title>
-<desc id="d">예약 · 외부 연동 2024.09 – 2026.06: 예약 Server(Planner) · 네이버 예약 · 여신티켓 · Google 예약 · 병원 홈페이지 · 4 Channel을 공통 연동 처리로 묶음 · Channel별 오류 Metric · 네이버 예약 시간 단위 고정 → 유연 단위 / 진료 · 진단 및 처방 · 수납 2023.04 – 2026.06: Order Set · Chart Template 새 Model · 진료비 계산 자동 회귀 검증 · 진단 및 처방 v2 Refactoring · Migration · 팀과 함께한 프로젝트 · 맡은 부분 · Domain Refactoring · Data Migration / AWS Infra · 비용 2024.03 – 2024.12: Console로 운영하던 Infra를 Terraform Code로 · ECS Service · VPC · Security Group · 시간대 Auto Scaling · arm64 전환 · ECS 비용 −20% · Build Runner 비용 −38% · 각 항목 비용 기준 / 장애 · 성능 증상 → 원인 → 해결: Connection Pool Exhaustion · → Sliding Window · RDS Proxy 적용 · Thundering Herd · → 배포 Pipeline Cache Warm-up 단계 · 응답 40초 초과 병목 → Batch 조회 · 대용량 CSV → 행 단위 Streaming</desc>
-<rect x="0.5" y="0.5" width="399.0" height="227.0" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
-<rect x="20.0" y="20.0" width="36" height="36" rx="10" fill="#0f766e"/>
-<g transform="translate(20,20) scale(1.000)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="11" width="18" height="16" rx="3"/><path d="M9 16.5h18M14 8.5v5M22 8.5v5"/><path d="M14 21.5l2.5 2.5 5-5"/></g>
-<text x="68.0" y="36.0" font-size="16.5" font-weight="700" fill="#1f2328" text-anchor="start">예약 · 외부 연동</text>
-<text x="68.0" y="54.0" font-size="13" font-weight="600" fill="#0f766e" text-anchor="start">2024.09 – 2026.06</text>
-<line x1="20.0" y1="68.0" x2="380.0" y2="68.0" stroke="#99f6e4"/>
-<circle cx="24.0" cy="80.8" r="2.6" fill="#14b8a6"/>
-<text x="34.0" y="86.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">예약 Server(Planner)</text>
-<circle cx="24.0" cy="104.8" r="2.6" fill="#14b8a6"/>
-<text x="34.0" y="110.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">네이버 예약 · 여신티켓 · Google 예약 ·</text>
-<text x="34.0" y="134.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">병원 홈페이지</text>
-<circle cx="24.0" cy="152.8" r="2.6" fill="#14b8a6"/>
-<text x="34.0" y="158.0" font-size="14.5" font-weight="700" fill="#0f766e" text-anchor="start">4 Channel을 공통 연동 처리로 묶음</text>
-<circle cx="24.0" cy="176.8" r="2.6" fill="#14b8a6"/>
-<text x="34.0" y="182.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">Channel별 오류 Metric</text>
-<circle cx="24.0" cy="200.8" r="2.6" fill="#14b8a6"/>
-<text x="34.0" y="206.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">네이버 예약 시간 단위 고정 → 유연 단위</text>
-<rect x="0.5" y="240.5" width="399.0" height="200.0" rx="14" fill="#eff6ff" stroke="#bfdbfe"/>
-<rect x="20.0" y="260.0" width="36" height="36" rx="10" fill="#1d4ed8"/>
-<g transform="translate(20,260) scale(1.000)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="16" height="19" rx="3"/><rect x="14" y="7.5" width="8" height="5" rx="1.5"/><path d="M14 18h8M14 22.5h5"/></g>
-<text x="68.0" y="276.0" font-size="16.5" font-weight="700" fill="#1f2328" text-anchor="start">진료 · 진단 및 처방 · 수납</text>
-<text x="68.0" y="294.0" font-size="13" font-weight="600" fill="#1d4ed8" text-anchor="start">2023.04 – 2026.06</text>
-<line x1="20.0" y1="308.0" x2="380.0" y2="308.0" stroke="#bfdbfe"/>
-<circle cx="24.0" cy="320.8" r="2.6" fill="#3b82f6"/>
-<text x="34.0" y="326.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">Order Set · Chart Template 새 Model</text>
-<circle cx="24.0" cy="344.8" r="2.6" fill="#3b82f6"/>
-<text x="34.0" y="350.0" font-size="14.5" font-weight="700" fill="#1d4ed8" text-anchor="start">진료비 계산 자동 회귀 검증</text>
-<circle cx="24.0" cy="368.8" r="2.6" fill="#3b82f6"/>
-<text x="34.0" y="374.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">진단 및 처방 v2 Refactoring · Migration</text>
-<text x="48.0" y="398.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="start">팀과 함께한 프로젝트</text>
-<circle cx="24.0" cy="413.8" r="2.6" fill="#3b82f6"/>
-<text x="34.0" y="419.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">맡은 부분 · Domain Refactoring · Data Migration</text>
-<rect x="0.5" y="453.5" width="399.0" height="221.0" rx="14" fill="#fff7ed" stroke="#fed7aa"/>
-<rect x="20.0" y="473.0" width="36" height="36" rx="10" fill="#c2410c"/>
-<g transform="translate(20,473) scale(1.000)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 26h12a5 5 0 0 0 .8-9.94A7 7 0 0 0 11.7 18.2 4 4 0 0 0 12.5 26z"/></g>
-<text x="68.0" y="489.0" font-size="16.5" font-weight="700" fill="#1f2328" text-anchor="start">AWS Infra · 비용</text>
-<text x="68.0" y="507.0" font-size="13" font-weight="600" fill="#c2410c" text-anchor="start">2024.03 – 2024.12</text>
-<line x1="20.0" y1="521.0" x2="380.0" y2="521.0" stroke="#fed7aa"/>
-<circle cx="24.0" cy="533.8" r="2.6" fill="#f97316"/>
-<text x="34.0" y="539.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">Console로 운영하던 Infra를 Terraform Code로</text>
-<text x="48.0" y="563.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="start">ECS Service · VPC · Security Group</text>
-<circle cx="24.0" cy="578.8" r="2.6" fill="#f97316"/>
-<text x="34.0" y="584.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">시간대 Auto Scaling</text>
-<circle cx="24.0" cy="602.8" r="2.6" fill="#f97316"/>
-<text x="34.0" y="608.0" font-size="14.5" font-weight="700" fill="#c2410c" text-anchor="start">arm64 전환 · ECS 비용 −20% ·</text>
-<text x="34.0" y="632.0" font-size="14.5" font-weight="700" fill="#c2410c" text-anchor="start">Build Runner 비용 −38%</text>
-<text x="48.0" y="656.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="start">각 항목 비용 기준</text>
-<rect x="0.5" y="687.5" width="399.0" height="221.0" rx="14" fill="#fff1f2" stroke="#fecdd3"/>
-<rect x="20.0" y="707.0" width="36" height="36" rx="10" fill="#be123c"/>
-<g transform="translate(20,707) scale(1.000)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 19h5l2.5-6 4 11 3-8 2 3h4.5"/></g>
-<text x="68.0" y="723.0" font-size="16.5" font-weight="700" fill="#1f2328" text-anchor="start">장애 · 성능</text>
-<text x="68.0" y="741.0" font-size="13" font-weight="600" fill="#be123c" text-anchor="start">증상 → 원인 → 해결</text>
-<line x1="20.0" y1="755.0" x2="380.0" y2="755.0" stroke="#fecdd3"/>
-<circle cx="24.0" cy="767.8" r="2.6" fill="#f43f5e"/>
-<text x="34.0" y="773.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">Connection Pool Exhaustion</text>
-<text x="48.0" y="797.0" font-size="14.5" font-weight="700" fill="#be123c" text-anchor="start">→ Sliding Window · RDS Proxy 적용</text>
-<circle cx="24.0" cy="812.8" r="2.6" fill="#f43f5e"/>
-<text x="34.0" y="818.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">Thundering Herd</text>
-<text x="48.0" y="842.0" font-size="14.5" font-weight="700" fill="#be123c" text-anchor="start">→ 배포 Pipeline Cache Warm-up 단계</text>
-<circle cx="24.0" cy="857.8" r="2.6" fill="#f43f5e"/>
-<text x="34.0" y="863.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">응답 40초 초과 병목 → Batch 조회</text>
-<circle cx="24.0" cy="881.8" r="2.6" fill="#f43f5e"/>
-<text x="34.0" y="887.0" font-size="14.5" font-weight="400" fill="#1f2328" text-anchor="start">대용량 CSV → 행 단위 Streaming</text>
+<desc id="d">맡은 일 — 예약 · 외부 연동: 예약 Server(Planner) · 공통 연동 처리 / 네이버 예약 · 여신티켓 · Google 예약 · 병원 홈페이지 | 진료 · 진단 및 처방 · 수납: Order Set · Chart Template · 진료비 계산 회귀 검증 / 팀과 함께한 진단 및 처방 v2 — Domain Refactoring · Data Migration | AWS Infra · IaC: Console로 운영하던 Infra → Terraform Code / ECS · VPC · Security Group · arm64 전환 · 시간대 Auto Scaling | Frontend → Full-stack: 진료 화면 · 품질 CI · Design System / Full-stack 겸임 — 병원 홈페이지 · Monorepo Server + Web</desc>
+<rect x="0" y="0" width="360" height="1" fill="#d8dee4"/>
+<circle cx="4" cy="21" r="3.5" fill="#1a7f72"/>
+<text x="16.0" y="26.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">예약 · 외부 연동</text>
+<text x="16.0" y="46.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">예약 Server(Planner) · 공통 연동 처리</text>
+<text x="16.0" y="65.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">네이버 예약 · 여신티켓 · Google 예약 · 병원 홈페이지</text>
+<rect x="0" y="79" width="360" height="1" fill="#d8dee4"/>
+<circle cx="4" cy="100" r="3.5" fill="#0969da"/>
+<text x="16.0" y="105.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">진료 · 진단 및 처방 · 수납</text>
+<text x="16.0" y="125.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">Order Set · Chart Template · 진료비 계산 회귀 검증</text>
+<text x="16.0" y="144.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">팀과 함께한 진단 및 처방 v2 — Domain Refactoring ·</text>
+<text x="16.0" y="163.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">Data Migration</text>
+<rect x="0" y="177" width="360" height="1" fill="#d8dee4"/>
+<circle cx="4" cy="198" r="3.5" fill="#b7791f"/>
+<text x="16.0" y="203.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">AWS Infra · IaC</text>
+<text x="16.0" y="223.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">Console로 운영하던 Infra → Terraform Code</text>
+<text x="16.0" y="242.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">ECS · VPC · Security Group · arm64 전환 ·</text>
+<text x="16.0" y="261.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">시간대 Auto Scaling</text>
+<rect x="0" y="275" width="360" height="1" fill="#d8dee4"/>
+<circle cx="4" cy="296" r="3.5" fill="#8250df"/>
+<text x="16.0" y="301.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Frontend → Full-stack</text>
+<text x="16.0" y="321.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">진료 화면 · 품질 CI · Design System</text>
+<text x="16.0" y="340.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">Full-stack 겸임 — 병원 홈페이지 ·</text>
+<text x="16.0" y="359.0" font-size="13" font-weight="400" fill="#424a53" text-anchor="start">Monorepo Server + Web</text>
 </svg>
