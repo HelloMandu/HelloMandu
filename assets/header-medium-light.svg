@@ -1,19 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="322" viewBox="0 0 560 322" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Helvetica, Arial, sans-serif">
 <title id="t">조성민 · Sungmin Jo — Software Engineer</title>
 <desc id="d">조성민 · Sungmin Jo — Software Engineer. Frontend에서 시작해 Backend와 AWS Infra까지, 5년 넘게 맡는 영역을 넓혀 온 Software Engineer입니다. 자격: AWS Certified Solutions Architect – Associate 2024.05 · 정보처리기사 2022.09</desc>
-<text x="281.89" y="45.17" font-size="27" font-weight="600" fill="#1f2328" text-anchor="middle" letter-spacing="3.78">SUNGMIN JO</text>
-<text x="228.99" y="75.17" font-size="14.57" font-weight="600" fill="#1f2328" text-anchor="end">조성민</text>
-<circle cx="239.99" cy="70.06" r="1.6" fill="#8c959f"/>
-<text x="250.99" y="75.17" font-size="13.63" font-weight="400" fill="#59636e" text-anchor="start">Software Engineer</text>
-<rect x="266" y="102.17" width="28" height="2" rx="1" fill="#8c959f" fill-opacity="0.45"/>
-<text x="280" y="145.17" font-size="14.57" font-weight="400" fill="#424a53" text-anchor="middle">Frontend에서 시작해 Backend와 AWS Infra까지,</text>
-<text x="280" y="172.17" font-size="14.57" font-weight="400" fill="#424a53" text-anchor="middle">5년 넘게 맡는 영역을 넓혀 온 Software Engineer입니다.</text>
-<rect x="117.81" y="205.67" width="324.38" height="47" rx="12" fill="#ffffff" fill-opacity="1" stroke="#d1d9e0" stroke-width="0.8"/>
-<g fill="none" stroke="#8c959f" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="134.81" cy="229.17" r="5.4"/><path d="M132.41 229.27L134.21 231.07L137.41 227.57"/></g>
-<text x="152.31" y="226.17" font-size="11.75" font-weight="400" fill="#1f2328" text-anchor="start">AWS Certified Solutions Architect – Associate</text>
-<text x="152.31" y="242.67" font-size="11.28" font-weight="400" fill="#59636e" text-anchor="start">2024.05</text>
-<rect x="117.81" y="261.67" width="324.38" height="47" rx="12" fill="#ffffff" fill-opacity="1" stroke="#d1d9e0" stroke-width="0.8"/>
-<g fill="none" stroke="#8c959f" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="134.81" cy="285.17" r="5.4"/><path d="M132.41 285.27L134.21 287.07L137.41 283.57"/></g>
-<text x="152.31" y="282.17" font-size="11.75" font-weight="400" fill="#1f2328" text-anchor="start">정보처리기사</text>
-<text x="152.31" y="298.67" font-size="11.28" font-weight="400" fill="#59636e" text-anchor="start">2022.09</text>
+<defs><style>
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.a{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.f{animation:fade 1s ease-out both}
+.g{transform-box:fill-box;transform-origin:0 50%;animation:grow 1s cubic-bezier(.3,.7,.2,1) both}
+.gc{transform-box:fill-box;transform-origin:50% 50%;animation:grow .9s cubic-bezier(.3,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.a,.f,.g,.gc{animation:none}}
+</style></defs>
+<g class="a" style="animation-delay:0.05s"><text x="281.89" y="45.17" font-size="27" font-weight="600" fill="#1f2328" text-anchor="middle" letter-spacing="3.78">SUNGMIN JO</text></g>
+<g class="a" style="animation-delay:0.18s"><text x="280" y="75.17" text-anchor="middle" font-size="13.63"><tspan font-size="14.57" font-weight="600" fill="#1f2328">조성민</tspan><tspan dx="9" fill="#8c959f">·</tspan><tspan dx="9" fill="#59636e">Software Engineer</tspan></text></g>
+<g class="gc" style="animation-delay:0.40s"><rect x="266" y="102.17" width="28" height="2" rx="1" fill="#8c959f" fill-opacity="0.45"/></g>
+<g class="a" style="animation-delay:0.50s"><text x="280" y="145.17" font-size="14.57" font-weight="400" fill="#424a53" text-anchor="middle">Frontend에서 시작해 Backend와 AWS Infra까지,</text></g>
+<g class="a" style="animation-delay:0.60s"><text x="280" y="172.17" font-size="14.57" font-weight="400" fill="#424a53" text-anchor="middle">5년 넘게 맡는 영역을 넓혀 온 Software Engineer입니다.</text></g>
+<g class="a" style="animation-delay:0.75s"><rect x="128.55" y="205.67" width="302.91" height="47" rx="12" fill="#ffffff" fill-opacity="1" stroke="#d1d9e0" stroke-width="0.8"/>
+<g fill="none" stroke="#8c959f" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="145.55" cy="229.17" r="5.4"/><path d="M143.15 229.27L144.95 231.07L148.15 227.57"/></g>
+<text x="163.05" y="226.17" font-size="11.75" font-weight="400" fill="#1f2328" text-anchor="start">AWS Certified Solutions Architect – Associate</text>
+<text x="163.05" y="242.67" font-size="11.28" font-weight="400" fill="#59636e" text-anchor="start">2024.05</text>
+<rect x="128.55" y="261.67" width="302.91" height="47" rx="12" fill="#ffffff" fill-opacity="1" stroke="#d1d9e0" stroke-width="0.8"/>
+<g fill="none" stroke="#8c959f" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="145.55" cy="285.17" r="5.4"/><path d="M143.15 285.27L144.95 287.07L148.15 283.57"/></g>
+<text x="163.05" y="282.17" font-size="11.75" font-weight="400" fill="#1f2328" text-anchor="start">정보처리기사</text>
+<text x="163.05" y="298.67" font-size="11.28" font-weight="400" fill="#59636e" text-anchor="start">2022.09</text></g>
 </svg>
