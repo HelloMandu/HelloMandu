@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="314" viewBox="0 0 360 314" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Helvetica, Arial, sans-serif">
 <title id="t">조성민 · Sungmin Jo — Software Engineer</title>
-<desc id="d">조성민 · Sungmin Jo — Software Engineer. Backend와 AWS Infra를 중심으로, 필요할 땐 Frontend까지 맡는 Software Engineer입니다. 5년 넘게 Healthcare Cloud EMR을 만들어 왔습니다. 자격: AWS Certified Solutions Architect – Associate 2024.05 · 정보처리기사 2022.09</desc>
+<desc id="d">조성민 · Sungmin Jo — Software Engineer. Backend · Frontend · AWS Infra를 모두 다루는 Full-stack Software Engineer입니다. 5년 넘게 Healthcare Cloud EMR을 만들어 왔습니다. 자격: AWS Certified Solutions Architect – Associate 2024.05 · 정보처리기사 2022.09</desc>
 <defs><style>
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -14,8 +14,8 @@
 <g class="a" style="animation-delay:0.05s"><text x="16" y="38.33" font-size="23" font-weight="600" fill="#1f2328" text-anchor="start" letter-spacing="3.22">SUNGMIN JO</text></g>
 <g class="a" style="animation-delay:0.18s"><text x="16" y="64.33" font-size="12.69"><tspan font-size="13.63" font-weight="600" fill="#1f2328">조성민</tspan><tspan dx="9" fill="#8c959f">·</tspan><tspan dx="9" fill="#59636e">Software Engineer</tspan></text></g>
 <g class="g" style="animation-delay:0.40s"><rect x="16" y="87.33" width="28" height="2" rx="1" fill="#8c959f" fill-opacity="0.45"/></g>
-<g class="a" style="animation-delay:0.50s"><text x="16" y="122.33" font-size="13.63" font-weight="400" fill="#424a53" text-anchor="start">Backend와 AWS Infra를 중심으로,</text></g>
-<g class="a" style="animation-delay:0.60s"><text x="16" y="147.33" font-size="13.63" font-weight="400" fill="#424a53" text-anchor="start">필요할 땐 Frontend까지 맡는 Software Engineer입니다.</text></g>
+<g class="a" style="animation-delay:0.50s"><text x="16" y="122.33" font-size="13.63" font-weight="400" fill="#424a53" text-anchor="start">Backend · Frontend · AWS Infra를 모두 다루는</text></g>
+<g class="a" style="animation-delay:0.60s"><text x="16" y="147.33" font-size="13.63" font-weight="400" fill="#424a53" text-anchor="start">Full-stack Software Engineer입니다.</text></g>
 <g class="a" style="animation-delay:0.70s"><text x="16" y="172.33" font-size="13.63" font-weight="400" fill="#424a53" text-anchor="start">5년 넘게 Healthcare Cloud EMR을 만들어 왔습니다.</text></g>
 <g class="a" style="animation-delay:0.75s"><rect x="16.5" y="199.83" width="302.91" height="47" rx="12" fill="#ffffff" fill-opacity="1" stroke="#d1d9e0" stroke-width="0.8"/>
 <g fill="none" stroke="#8c959f" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="33.5" cy="223.33" r="5.4"/><path d="M31.1 223.43L32.9 225.23L36.1 221.73"/></g>
