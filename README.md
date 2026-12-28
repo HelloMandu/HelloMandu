@@ -53,7 +53,7 @@ Frontend에서 시작해 Backend와 AWS Infra까지, 5년 넘게 맡는 영역�
   <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/stack-medium-dark.svg">
   <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/stack-medium-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/stack-dark.svg">
-  <img alt="Tech Stack — Backend · Frontend: TypeScript · NestJS · GraphQL · TypeORM · PostgreSQL · Redis · React | AWS · 운영: ECS · RDS Proxy · Lambda · Terraform · GitHub Actions · Datadog | Data · AI 도구: dbt · Dagster · Claude Code · Antigravity | 학습: Python · FastAPI · LangGraph · MCP · Java · Spring Boot · JPA" src="./assets/stack-light.svg">
+  <img alt="Tech Stack — Language · Frontend: TypeScript · Python · Java · React | Backend: NestJS · GraphQL · TypeORM · Spring Boot · JPA · FastAPI | Data: PostgreSQL · Redis · dbt · Dagster | AWS · 운영: ECS · RDS Proxy · Lambda · Terraform · GitHub Actions · Datadog | AI: Claude Code · Antigravity · LangGraph · MCP" src="./assets/stack-light.svg">
 </picture>
 
 <details>
