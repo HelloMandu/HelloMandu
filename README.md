@@ -64,11 +64,9 @@ Frontend에서 시작해 Backend와 AWS Infra까지, 5년 넘게 맡는 영역�
 | :-- | :-- | :-- |
 | <sub>자격</sub> | <sub>AWS Certified Solutions Architect – Associate</sub> | <sub>2024.05</sub> |
 | | <sub>정보처리기사</sub> | <sub>2022.09</sub> |
-| <sub>수상</sub> | <sub>2020 부산코딩경진대회 대학부 금상</sub> | <sub>2020.09</sub> |
-| | <sub>교내 학생 코딩경진대회 우수상</sub> | <sub>2020.12</sub> |
+| <sub>수상</sub> | <sub>2020 부산코딩경진대회 금상</sub> | <sub>2020.09</sub> |
 | <sub>외주</sub> | <sub>모두의 주차장 · 주차공유 Web App — React · Express · MySQL</sub> | <sub>2020.11⁠–⁠12</sub> |
-| <sub>연구</sub> | <sub>학부연구생 · Computer Vision — YOLO 탐지 · SORT 추적</sub> | <sub>2019.03⁠–⁠2020.02</sub> |
-| <sub>App</sub> | <sub>스마트캠퍼스 App '디스이즈(DSIS)' — 개발팀 부팀장 · Server 팀장 · Play Store · App Store 출시</sub> | <sub>2018.04⁠–⁠2020.09</sub> |
+| <sub>App</sub> | <sub>디스이즈(DSIS) — 개발팀 부팀장 · Server 팀장 · Play Store · App Store 출시</sub> | <sub>2018.04⁠–⁠2020.09</sub> |
 
 </details>
 
