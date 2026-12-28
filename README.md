@@ -7,8 +7,9 @@
   <img alt="조성민 · Sungmin Jo — Software Engineer · Healthcare 5년+ · Backend · Full-stack · AWS · WeavrCare · Cloud EMR 닥터팔레트 2021.02 – 2026.06" src="./assets/header-light.svg">
 </picture>
 
-WeavrCare의 Cloud EMR **닥터팔레트**를 Frontend로 시작해 Backend · AWS Infra까지, 5년 넘게 팀과 함께 만들었습니다.<br>
-<sub>Software Engineer who built a cloud EMR with the team for 5+ years (2021–2026) — from Frontend to Backend and AWS Infra.</sub><br>
+Frontend에서 시작해 Backend와 AWS Infra까지, 5년 넘게 맡는 영역을 넓혀 온 Software Engineer입니다.<br>
+외부 서비스 연동 · Infra를 Code로 옮기는 일 · 운영 문제를 원인부터 푸는 일을 팀과 함께 해 왔습니다.<br>
+<sub>A software engineer who has grown from Frontend to Backend and AWS infrastructure over 5+ years — integrating external services, moving infrastructure into code, and solving production issues from the root cause, together with the team.</sub><br>
 <sub><a href="mailto:tjdals6695@gmail.com">tjdals6695@gmail.com</a></sub>
 
 ### 맡은 일
@@ -64,7 +65,7 @@ WeavrCare의 Cloud EMR **닥터팔레트**를 Frontend로 시작해 Backend · A
 | <sub>자격</sub> | <sub>AWS Certified Solutions Architect – Associate</sub> | <sub>2024.05</sub> |
 | | <sub>정보처리기사</sub> | <sub>2022.09</sub> |
 | <sub>수상</sub> | <sub>2020 부산코딩경진대회 대학부 금상</sub> | <sub>2020.09</sub> |
-| | <sub>제2회 동아대학교 학생 코딩경진대회 우수상</sub> | <sub>2020.12</sub> |
+| | <sub>교내 학생 코딩경진대회 우수상</sub> | <sub>2020.12</sub> |
 | <sub>외주</sub> | <sub>모두의 주차장 · 주차공유 Web App — React · Express · MySQL</sub> | <sub>2020.11⁠–⁠12</sub> |
 | <sub>연구</sub> | <sub>학부연구생 · Computer Vision — YOLO 탐지 · SORT 추적</sub> | <sub>2019.03⁠–⁠2020.02</sub> |
 | <sub>App</sub> | <sub>스마트캠퍼스 App '디스이즈(DSIS)' — 개발팀 부팀장 · Server 팀장 · Play Store · App Store 출시</sub> | <sub>2018.04⁠–⁠2020.09</sub> |
