@@ -12,8 +12,8 @@
 </p>
 
 <p align="center"><a href="mailto:tjdals6695@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Gmail-3a4160?style=flat&logo=gmail&logoColor=white">
-  <img alt="Gmail" src="https://img.shields.io/badge/Gmail-2f3150?style=flat&logo=gmail&logoColor=white">
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Gmail-4a5a4e?style=flat&logo=gmail&logoColor=white">
+  <img alt="Gmail" src="https://img.shields.io/badge/Gmail-56665a?style=flat&logo=gmail&logoColor=white">
 </picture></a></p>
 
 <br>
