@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Helvetica, Arial, sans-serif">
+<title id="t">한눈에</title>
+<desc id="d">5년+ — Healthcare EMR (Frontend 2년 → Backend 3년) / 4 Channel — 외부 예약을 한 Schedule로 (공통 연동 처리) / 42% — Infra 비용 절감 (arm64 · 시간대 Auto Scaling) / Terraform — Infra를 IaC로 (Console 운영 → Code)</desc>
+<rect x="0.5" y="0.5" width="213.5" height="131" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="18.0" y="18" width="28" height="4" rx="2" fill="#64748b"/>
+<text x="18.0" y="58.0" font-size="30" font-weight="700" fill="#94a3b8" text-anchor="start" letter-spacing="-0.5">5년+</text>
+<text x="18.0" y="84.0" font-size="14" font-weight="700" fill="#f0f6fc" text-anchor="start">Healthcare EMR</text>
+<text x="18.0" y="104.0" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">Frontend 2년 → Backend 3년</text>
+<rect x="229.0" y="0.5" width="213.5" height="131" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="246.5" y="18" width="28" height="4" rx="2" fill="#14b8a6"/>
+<text x="246.5" y="58.0" font-size="30" font-weight="700" fill="#2dd4bf" text-anchor="start" letter-spacing="-0.5">4 Channel</text>
+<text x="246.5" y="84.0" font-size="14" font-weight="700" fill="#f0f6fc" text-anchor="start">외부 예약을 한 Schedule로</text>
+<text x="246.5" y="104.0" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">공통 연동 처리</text>
+<rect x="457.5" y="0.5" width="213.5" height="131" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="475.0" y="18" width="28" height="4" rx="2" fill="#f97316"/>
+<text x="475.0" y="58.0" font-size="30" font-weight="700" fill="#fb923c" text-anchor="start" letter-spacing="-0.5">42%</text>
+<text x="475.0" y="84.0" font-size="14" font-weight="700" fill="#f0f6fc" text-anchor="start">Infra 비용 절감</text>
+<text x="475.0" y="104.0" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">arm64 · 시간대 Auto Scaling</text>
+<rect x="686.0" y="0.5" width="213.5" height="131" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="703.5" y="18" width="28" height="4" rx="2" fill="#f97316"/>
+<text x="703.5" y="58.0" font-size="30" font-weight="700" fill="#fb923c" text-anchor="start" letter-spacing="-0.5">Terraform</text>
+<text x="703.5" y="84.0" font-size="14" font-weight="700" fill="#f0f6fc" text-anchor="start">Infra를 IaC로</text>
+<text x="703.5" y="104.0" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">Console 운영 → Code</text>
+</svg>
