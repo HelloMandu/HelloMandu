@@ -17,7 +17,7 @@ WeavrCare의 Cloud EMR **닥터팔레트**를 Frontend로 시작해 Backend · A
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/journey-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/journey-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/journey-dark.svg">
-  <img width="100%" alt="걸어온 길 — 입사 전(동아대 컴퓨터공학 2015.03–2021.02 · 부산코딩경진대회 금상) → Frontend 2021.02–2023.03(진료 화면 · 품질 CI · Design System) → Backend · AWS Infra 2023.04–2026.06(예약 Planner · 외부 예약 4 Channel · 진료 · 진단 및 처방 · 수납 Server · Terraform IaC · Infra 비용 42% 절감 · 2025.08부터 Full-stack 겸임) → 학습: 신한DS 금융SW 아카데미 2026.05–2026.11" src="./assets/journey-light.svg">
+  <img width="100%" alt="걸어온 길 — 입사 전(디스이즈 Server 팀장 · 부산코딩경진대회 금상) → Frontend 2021.02–2023.03(진료 화면 · 품질 CI · Design System) → Backend · AWS Infra 2023.04–2026.06(예약 Planner · 외부 예약 4 Channel · 진료 · 진단 및 처방 · 수납 Server · Terraform IaC · Infra 비용 42% 절감 · 2025.08부터 Full-stack 겸임)" src="./assets/journey-light.svg">
 </picture>
 
 ## 한눈에
@@ -97,7 +97,7 @@ WeavrCare의 Cloud EMR **닥터팔레트**를 Frontend로 시작해 Backend · A
     </td>
   </tr>
   <tr>
-    <td><b>학습</b><br><sub>교육 과정</sub></td>
+    <td><b>학습</b></td>
     <td>
       <img alt="Python" src="https://img.shields.io/badge/Python-4d4d68?style=flat-square&logo=python&logoColor=white">
       <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-4d4d68?style=flat-square&logo=fastapi&logoColor=white">
@@ -111,15 +111,13 @@ WeavrCare의 Cloud EMR **닥터팔레트**를 Frontend로 시작해 Backend · A
 </table>
 
 <details>
-<summary><b>자격 · 교육 · 입사 전 활동</b></summary>
+<summary><b>자격 · 입사 전 활동</b></summary>
 <br>
 
 | 구분 | 내용 | 기간 |
 | :-- | :-- | :-- |
 | 자격 | AWS Certified Solutions Architect – Associate | 2024.05 |
 | | 정보처리기사 | 2022.09 |
-| 교육 | 신한DS 금융SW 아카데미 7기 · Full-stack · AI 976시간 | 2026.05 – 2026.11 |
-| 학력 | 동아대학교 컴퓨터공학 학사 | 2015.03 – 2021.02 |
 | 수상 | 2020 부산코딩경진대회 대학부 금상 | 2020.09 |
 | | 제2회 동아대학교 학생 코딩경진대회 우수상 | 2020.12 |
 | 외주 | 모두의 주차장 · 주차공유 Web App — React · Express · MySQL | 2020.11 – 2020.12 |

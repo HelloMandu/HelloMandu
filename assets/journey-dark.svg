@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="304" viewBox="0 0 712 304" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
 <title id="t">걸어온 길 — 조성민</title>
-<desc id="d">입사 전(동아대 컴퓨터공학 2015.03–2021.02 · 부산코딩경진대회 금상) → Frontend 2021.02–2023.03 → Backend · AWS Infra 2023.04–2026.06(예약 Planner · 외부 예약 4 Channel, 진료 · 진단 및 처방 · 수납 Server, Terraform IaC, Infra 비용 42% 절감, 2025.08부터 Full-stack 겸임) → 학습: 신한DS 금융SW 아카데미 2026.05–2026.11</desc>
-<rect x="0.5" y="0.5" width="899" height="303" rx="12" fill="#1e1e2a" stroke="none"/>
+<desc id="d">입사 전(디스이즈 Server 팀장 · 부산코딩경진대회 금상) → Frontend 2021.02–2023.03 → Backend · AWS Infra 2023.04–2026.06(예약 Planner · 외부 예약 4 Channel, 진료 · 진단 및 처방 · 수납 Server, Terraform IaC, Infra 비용 42% 절감, 2025.08부터 Full-stack 겸임)</desc>
+<rect x="0.5" y="0.5" width="711" height="303" rx="12" fill="#1e1e2a" stroke="none"/>
 <text x="16" y="30" font-size="17" font-weight="700" fill="#f4f6fb" text-anchor="start">걸어온 길</text>
 <text x="16" y="49" font-size="11" font-weight="400" fill="#dadde9" text-anchor="start">맡은 범위가 넓어진 순서 · Frontend · Backend 칸 폭 = 재직 기간</text>
 <rect x="16" y="146" width="160" height="90" rx="8" fill="none" stroke="#686678"/>
-<text x="30" y="168" font-size="11" font-weight="400" fill="#dadde9" text-anchor="start">2015.03 – 2021.02</text>
+<text x="30" y="168" font-size="11" font-weight="400" fill="#dadde9" text-anchor="start">2018.04 – 2020.12</text>
 <text x="30" y="188" font-size="14" font-weight="700" fill="#f4f6fb" text-anchor="start">입사 전</text>
-<text x="30" y="208" font-size="11.5" font-weight="400" fill="#f4f6fb" text-anchor="start">동아대 컴퓨터공학</text>
+<text x="30" y="208" font-size="11.5" font-weight="400" fill="#f4f6fb" text-anchor="start">디스이즈 Server 팀장</text>
 <text x="30" y="225" font-size="11.5" font-weight="400" fill="#f4f6fb" text-anchor="start">부산코딩경진대회 금상</text>
 <rect x="186" y="110" width="200" height="126" rx="8" fill="#1f397c" stroke="#4a92ff"/>
 <text x="200" y="132" font-size="11" font-weight="400" fill="#cadfff" text-anchor="start">2021.02 – 2023.03</text>
@@ -27,11 +27,6 @@
 <text x="410" y="226" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">42%</text>
 <text x="476" y="215" font-size="11" font-weight="700" fill="#ffffff" text-anchor="start">Infra 비용 절감</text>
 <text x="476" y="229" font-size="10.5" font-weight="400" fill="#eff7ff" text-anchor="start">arm64 전환 · 시간대 Auto Scaling</text>
-<rect x="706" y="146" width="178" height="90" rx="8" fill="none" stroke="#686678" stroke-dasharray="4 3"/>
-<text x="720" y="168" font-size="11" font-weight="400" fill="#dadde9" text-anchor="start">2026.05 – 2026.11</text>
-<text x="720" y="188" font-size="14" font-weight="700" fill="#f4f6fb" text-anchor="start">학습</text>
-<text x="720" y="208" font-size="11.5" font-weight="400" fill="#f4f6fb" text-anchor="start">신한DS 금융SW 아카데미</text>
-<text x="720" y="225" font-size="11.5" font-weight="400" fill="#f4f6fb" text-anchor="start">Full-stack · AI 976시간</text>
 <rect x="611.4" y="245" width="84.6" height="4" rx="2" fill="#8ebbff"/>
 <text x="603.4" y="251" font-size="10.5" font-weight="400" fill="#dadde9" text-anchor="end">Full-stack 겸임 2025.08 –</text>
 <line x1="186" y1="261" x2="696" y2="261" stroke="#4d4d68"/>
