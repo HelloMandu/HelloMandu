@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="44" viewBox="0 0 360 44" role="img" aria-labelledby="t d">
-<title id="t">Sungmin Jo</title>
-<desc id="d">맺음 — 양끝이 사라지는 가는 선과 가운데 작은 점 셋</desc>
-<defs><linearGradient id="fdL" x1="0" x2="1"><stop offset="0" stop-color="#b9c5b9" stop-opacity="0"/><stop offset="1" stop-color="#b9c5b9" stop-opacity="1"/></linearGradient><linearGradient id="fdR" x1="0" x2="1"><stop offset="0" stop-color="#b9c5b9" stop-opacity="1"/><stop offset="1" stop-color="#b9c5b9" stop-opacity="0"/></linearGradient></defs>
-<rect x="40" y="19.6" width="118" height="0.8" fill="url(#fdL)"/><rect x="202" y="19.6" width="118" height="0.8" fill="url(#fdR)"/><circle cx="171" cy="20" r="1.6" fill="#6d8071" fill-opacity="0.45"/><circle cx="180" cy="20" r="2.1" fill="#6d8071" fill-opacity="0.8"/><circle cx="189" cy="20" r="1.6" fill="#6d8071" fill-opacity="0.45"/>
-</svg>

@@ -12,8 +12,8 @@
 </p>
 
 <p align="center"><a href="mailto:tjdals6695@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Gmail-4a5a4e?style=flat&logo=gmail&logoColor=white">
-  <img alt="Gmail" src="https://img.shields.io/badge/Gmail-56665a?style=flat&logo=gmail&logoColor=white">
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Gmail-30363d?style=flat&logo=gmail&logoColor=white">
+  <img alt="Gmail" src="https://img.shields.io/badge/Gmail-24292f?style=flat&logo=gmail&logoColor=white">
 </picture></a></p>
 
 <br>
@@ -45,14 +45,3 @@
 </picture>
 
 </details>
-
-<p align="center">
-<picture>
-  <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/footer-narrow-dark.svg">
-  <source media="(max-width: 543px)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/footer-narrow-light.svg">
-  <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/footer-medium-dark.svg">
-  <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/footer-medium-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloMandu/HelloMandu/HEAD/assets/footer-dark.svg">
-  <img alt="" src="./assets/footer-light.svg">
-</picture>
-</p>
